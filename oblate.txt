@@ -1,0 +1,9 @@
+set tempo 108
+new synth sine time(1/6) note([0 5 7 10 5 7] 3) shape(270) fx(degrade 0.4) fx(chorus) fx(delay 3/12)
+new synth saw super(2 0.005) time(1) shape(30 2200) note([-4 -2 0 3] 0) fx(degrade 0.4) fx(chorus)
+new sample snare_fat time(1 1/4) shape(330) fx(compress) fx(delay)
+new sample kick_vintage time(1)
+new sample kick_808_dist time(1 2/16) amp(1.18) fx(compress)
+new sample hat_808 time(1/2) shape(200) speed(0.75)
+new sample hat_click time(1/2 3/32) shape(200) fx(delay)
+new sample maracas_808 time(1/2 5/32)

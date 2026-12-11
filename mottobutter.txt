@@ -1,0 +1,8 @@
+set tempo 84
+new sample kick_vintage time(1)
+new sample kick_dub time(1 3/32) play([1 0.32])
+new sample hat_min time(1/2 5/32) fx(delay)
+new sample snare_fat time(1/2 9/32) speed(1) shape(400) amp(1.32) fx(delay)
+new sample snare_909 time(1 7/32) shape(160) fx(delay)
+new sample snare_808 time(1 8/32) shape(110) fx(delay)
+new sample rhodes_8bit shape(1200) time(1/2 3/32) speed([1 1 1.5 0.75]) fx(chorus)

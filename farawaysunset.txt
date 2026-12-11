@@ -1,0 +1,11 @@
+set tempo 90
+list z0 join(copy([7 5 7 10] 4) copy([7 5 7 12] 4))
+list y0 join(fill(1 16) fill(0 16))
+new synth sine time(1/16) shape(11 70 10) note(z0 2) play(y0) fx(delay 3/8) amp(0.5)
+new synth saw super(2 0.001) shape(160 400 1600) time(1) note([-4 -2 0 3] 0) fx(degrade 0.4) fx(chorus) fx(filter low 840) amp(0.6)
+new synth saw super(2 0.004) shape(500) time(1/8) note(join(copy([2 3 7 3 2 3 10 3] 2) [2 3 5 3 2 3 7 3]) 2) fx(chorus) fx(filter low 1200) amp(0.5) fx(delay 1/32) amp(0.6)
+new sample kick_808 time(1)
+new sample kick_808_dist time(1 2/16) amp(0.87)
+new sample hat_808 time(1/2) amp(0.3) fx(delay)
+new sample hat_min time(1/2 1/4) amp(0.4)
+new sample snare_dub shape([50 80 120 160 100]) time(1/16) play(copy([0 0 0 0.04 0 0 1 0] 2)) amp(0.8) fx(chorus)

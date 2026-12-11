@@ -1,0 +1,10 @@
+set tempo 84
+new sample kick_909 time(1) speed(0.72)
+new sample kick_909 time(1 3/32) speed(0.91)
+new sample hat_808 time(1/4 1/32) shape(64)
+new sample hat_909 time(1/4 7/32) shape(72)
+new sample tabla_hi time(1/2 1/32)
+new sample tabla_lo time(1 4/32)
+new sample tabla_mid time(1/2 6/32)
+new sample snare_909 time(1/2 5/32) speed([1.33 1.8]) fx(delay 3/32)
+new sample snare_808 time(1/2 13/32) shape(150) fx(delay 3/16)
