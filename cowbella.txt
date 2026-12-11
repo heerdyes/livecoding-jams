@@ -1,0 +1,12 @@
+set tempo 88
+set scale chromatic
+
+new synth saw time(1/8) shape(20 10 40) note([0 7 12] 0) fx(chorus) fx(filter low [1000 1100 1200 1080] 0.25) fx(delay)
+new synth saw super(2 0.003) time(1/2) shape(20 50 800) note([0 2 4 5] -1) fx(vowel [a o u] 3/4) fx(chorus)
+
+new sample kick_808 time(1/8) play([1 1 0 0 0.09 0 0 0]) amp(1.44)
+new sample [snare_909 snare_808] time(1/8) play([0 0 0 1 0 0 0 0.07]) fx(delay) fx(chorus)
+new sample [hat_909 hat_808] time(1/8) play([1 0 0.6 0 1 0.2 0.4 0]) fx(delay)
+new sample cowbell_808 shape(1 50) time(1/16) play([0 1 0 0 1 0 0 0]) fx(delay) amp(0.58)
+
+new synth sine super(2 12) shape(1 64) time(1/8) play([1 1 0 1 0 1]) note([5 7 12 5 7 4] 2) fx(chorus) fx(delay)
